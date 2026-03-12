@@ -1,0 +1,9 @@
+llm-deepv32:
+  url: "https://<YOUR_BASE_URL>/v1/chat/completions"
+  model: "<YOUR_MODEL_NAME>"
+  key: "<YOUR_API_KEY>"
+
+gemini-pro:
+  url: "https://<YOUR_BASE_URL>/v1/chat/completions"
+  model: "<YOUR_MODEL_NAME>"
+  key: "<YOUR_API_KEY>"
